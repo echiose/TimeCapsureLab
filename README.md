@@ -70,19 +70,19 @@ All three charts can be exported as PNG images.
 
 The application generates two probable primes, `p` and `q`, and computes:
 
-\[
-n=pq
-\]
+$$
+p,\ q
+$$
 
-\[
-\varphi(n)=(p-1)(q-1)
-\]
+$$
+\varphi(n) = (p - 1)(q - 1)
+$$
 
 A random value `a` is selected such that:
 
-\[
+$$
 1<a<n,\qquad \gcd(a,n)=1
-\]
+$$
 
 The parameter `t` determines the number of sequential modular squarings required to solve the puzzle.
 
@@ -90,21 +90,21 @@ The parameter `t` determines the number of sequential modular squarings required
 
 Using the secret factorization:
 
-\[
+$$
 y=a^{2^t\bmod\varphi(n)}\bmod n
-\]
+$$
 
 **Sequential puzzle solving**
 
 Without knowledge of the factorization:
 
-\[
+$$
 y_0=a
-\]
+$$
 
-\[
+$$
 y_{i+1}=y_i^2\bmod n
-\]
+$$
 
 After exactly `t` operations, the solver obtains the value required for recovering the encryption key.
 
