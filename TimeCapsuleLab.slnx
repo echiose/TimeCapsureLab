@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TimeCapsuleLab.Tests/TimeCapsuleLab.Tests.csproj" Id="d43aa8cf-33a5-4c18-9934-7cc7e1c0bce6" />
+  <Project Path="TimeCapsuleLab/TimeCapsuleLab.csproj" />
+</Solution>
