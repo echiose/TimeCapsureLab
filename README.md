@@ -81,7 +81,11 @@ $$
 A random value `a` is selected such that:
 
 $$
-1<a<n,\qquad \gcd(a,n)=1
+1 < a < n
+$$
+
+$$
+\gcd(a,n) = 1
 $$
 
 The parameter `t` determines the number of sequential modular squarings required to solve the puzzle.
@@ -105,6 +109,7 @@ $$
 $$
 y_{i+1}=y_i^2\bmod n
 $$
+
 
 After exactly `t` operations, the solver obtains the value required for recovering the encryption key.
 
